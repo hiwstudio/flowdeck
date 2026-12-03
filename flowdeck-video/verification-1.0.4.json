@@ -1,0 +1,158 @@
+{
+  "version": "1.0.4",
+  "date": "2026-10-07",
+  "inputLog": "C:\\Users\\ALLTRON\\Downloads\\flowdeck-video-log (4).json",
+  "inputLogSHA256": "20591dba2e743c9800db698aaba40a40275351c2dfa806db96029d6384075806",
+  "finding": "The active result tracker included older completed cards in later prompts. Three x1 prompts recorded 1, 2 and 4 results; repeated hashes prove cross-prompt duplicate saves.",
+  "triggerBoundary": "Redacted media aliases do not establish the exact thumbnail rotation/remount mechanism. Source review confirms the active-run missing-history check only ran after a document change and unfamiliar completed cards were admitted.",
+  "job": "hiw-video-three-prompt-r01",
+  "outputRoot": "C:\\Users\\ALLTRON\\HIWstudio\\flowdeck-video-tests\\three-prompt-r01",
+  "priorResults": [
+    {
+      "promptId": "shot-01-gentle-nod",
+      "flowHint": 1,
+      "recordedResults": 1,
+      "clips": [
+        {
+          "path": "video/shot-01-gentle-nod-05.mp4",
+          "receiptBytes": 916900,
+          "receiptHash": "52fd6fb6dfc6b875d79c28a33bd284d72360b1dc88e0974ea987bac1d9be6d93",
+          "exists": true,
+          "actualBytes": 916900,
+          "actualHash": "52fd6fb6dfc6b875d79c28a33bd284d72360b1dc88e0974ea987bac1d9be6d93",
+          "receiptMatched": true
+        }
+      ]
+    },
+    {
+      "promptId": "shot-02-single-blink",
+      "flowHint": 1,
+      "recordedResults": 2,
+      "clips": [
+        {
+          "path": "video/shot-02-single-blink-01.mp4",
+          "receiptBytes": 916900,
+          "receiptHash": "52fd6fb6dfc6b875d79c28a33bd284d72360b1dc88e0974ea987bac1d9be6d93",
+          "exists": true,
+          "actualBytes": 916900,
+          "actualHash": "52fd6fb6dfc6b875d79c28a33bd284d72360b1dc88e0974ea987bac1d9be6d93",
+          "receiptMatched": true
+        },
+        {
+          "path": "video/shot-02-single-blink-03.mp4",
+          "receiptBytes": 760289,
+          "receiptHash": "b94d1ef38c0a093e33c0baf0a588ebf6e6f176370b81cf176fd70f35fc66079a",
+          "exists": true,
+          "actualBytes": 760289,
+          "actualHash": "b94d1ef38c0a093e33c0baf0a588ebf6e6f176370b81cf176fd70f35fc66079a",
+          "receiptMatched": true
+        }
+      ]
+    },
+    {
+      "promptId": "shot-03-eyebrow-raise",
+      "flowHint": 1,
+      "recordedResults": 4,
+      "clips": [
+        {
+          "path": "video/shot-03-eyebrow-raise-01.mp4",
+          "receiptBytes": 760289,
+          "receiptHash": "b94d1ef38c0a093e33c0baf0a588ebf6e6f176370b81cf176fd70f35fc66079a",
+          "exists": true,
+          "actualBytes": 760289,
+          "actualHash": "b94d1ef38c0a093e33c0baf0a588ebf6e6f176370b81cf176fd70f35fc66079a",
+          "receiptMatched": true
+        },
+        {
+          "path": "video/shot-03-eyebrow-raise-02.mp4",
+          "receiptBytes": 916900,
+          "receiptHash": "52fd6fb6dfc6b875d79c28a33bd284d72360b1dc88e0974ea987bac1d9be6d93",
+          "exists": true,
+          "actualBytes": 916900,
+          "actualHash": "52fd6fb6dfc6b875d79c28a33bd284d72360b1dc88e0974ea987bac1d9be6d93",
+          "receiptMatched": true
+        },
+        {
+          "path": "video/shot-03-eyebrow-raise-03.mp4",
+          "receiptBytes": 510032,
+          "receiptHash": "6246e6fc296debccd0881bb507d10e29ff03d9c6708f4752e7ed9122dfdb375e",
+          "exists": true,
+          "actualBytes": 510032,
+          "actualHash": "6246e6fc296debccd0881bb507d10e29ff03d9c6708f4752e7ed9122dfdb375e",
+          "receiptMatched": true
+        },
+        {
+          "path": "video/shot-03-eyebrow-raise-04.mp4",
+          "receiptBytes": 808462,
+          "receiptHash": "2fd770ad457a13cd7821752e0aca12a0efe17e0408967c3940828169ed3de783",
+          "exists": true,
+          "actualBytes": 808462,
+          "actualHash": "2fd770ad457a13cd7821752e0aca12a0efe17e0408967c3940828169ed3de783",
+          "receiptMatched": true
+        }
+      ]
+    }
+  ],
+  "duplicateHashes": {
+    "52fd6fb6dfc6b875d79c28a33bd284d72360b1dc88e0974ea987bac1d9be6d93": [
+      {
+        "promptId": "shot-01-gentle-nod",
+        "path": "video/shot-01-gentle-nod-05.mp4"
+      },
+      {
+        "promptId": "shot-02-single-blink",
+        "path": "video/shot-02-single-blink-01.mp4"
+      },
+      {
+        "promptId": "shot-03-eyebrow-raise",
+        "path": "video/shot-03-eyebrow-raise-02.mp4"
+      }
+    ],
+    "b94d1ef38c0a093e33c0baf0a588ebf6e6f176370b81cf176fd70f35fc66079a": [
+      {
+        "promptId": "shot-02-single-blink",
+        "path": "video/shot-02-single-blink-03.mp4"
+      },
+      {
+        "promptId": "shot-03-eyebrow-raise",
+        "path": "video/shot-03-eyebrow-raise-01.mp4"
+      }
+    ]
+  },
+  "imageDownloadEvidence": "The exported log establishes duplicate MP4 saves; it does not independently establish an image download. Explicit image URL/MIME and menu scope guards were added.",
+  "changes": [
+    "Observe explicit new generation progress before Generate and retain a continuous rendering-to-completion trace under the submission token",
+    "Ignore unfamiliar completed cards and generic preview loading spinners; exclude picker items and hidden video templates in image cards",
+    "Use only provider IDs for pending-card remount recovery; shared start-frame/loading posters are not generation identity",
+    "Remove static DOM-node matching and count/remainder-based automatic reassignment; reject contradictory permanent IDs",
+    "Reject sources assigned to other results before downloading and duplicate saved video hashes before final writing",
+    "Require decoded visible selected-player sources, reject stale currentSrc/src transitions, verify recorded editor identity and remove network-only source fallback",
+    "Scope native Download and Original actions to the selected video menu/export context; reject known image URLs and image MIME types",
+    "Add Replace clips for completed prompts; archive previous receipts, preserve files/submission and accept explicit corrected clip counts with fresh cache IDs",
+    "Explicit recovery can correct untrusted legacy assignments without treating their wrong labels as proof of ownership",
+    "Exclude nested reference-asset IDs and prevent a shared generation/batch ID alone from merging sibling clips"
+  ],
+  "checks": {
+    "javascriptSyntax": "passed: node --check on all ten source files",
+    "manifestJSON": "parsed",
+    "imageFilesUnchanged": 31,
+    "automatedTests": "not run or changed for this request",
+    "liveOwnershipAcceptance": "pending owner-run browser check",
+    "computerUse": false,
+    "agentSubmittedPaidGeneration": false
+  },
+  "backup": "C:/Users/ALLTRON/FlowDeck/backups/flowdeck-video-1.0.3-before-generation-ownership-fix-20261007/flowdeck-video",
+  "sourceHashes": {
+    "src/core.js": "86ccdca0ea6ad639924ce82b23e94146ca77d43c652625b9616f4b5981ce2a1e",
+    "src/engine.js": "9d5f8d34bf342ae5e124b41bfaf081c9ab8c40dfaa0056a5f352cd8ec451a382",
+    "src/files.js": "b0d4c989517447e5e1c8b650d207c9bb78b3cb103ecf575d244cf1df76a05987",
+    "src/flow.js": "34cc6779bf804ddce4911837353d1486e3a8c336899820e8982a3e0a9aeecde8",
+    "src/panel.js": "fe9099159ab38d2e793467cd7fe28dbb64aa6ebcca9764dbaf461f855e8b51a7",
+    "src/reference.js": "d8ad7d20710d1e65ee5af5609c817ee5b31dfc9c238f36fdfacd5bbac29221b6",
+    "src/selectors.js": "0a2b11f738b6c1947e8cb7607199d10ede9a264d779a9b9ac03a261173338c5a",
+    "src/storage.js": "1010d1ae24304cd64ff72441ff55f17a7d744bd8e5690c59b8f6a857c8606309",
+    "src/trusted-input.js": "c7d5f363ccaa65b0df438725769ef9b5b395a0d18eff3d6cfc3315d7a42b3d41",
+    "src/worker.js": "b3f500d36bc1f97a563de6044975bef62c7761be4f3f4083d566fd8108df72a2",
+    "manifest.json": "ba96e66ace0a0e90b21cb7e27b559eb74999e25933c664548500f9447168c6fc"
+  }
+}

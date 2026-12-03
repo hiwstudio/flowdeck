@@ -1,0 +1,29 @@
+### Mo → `characters/refs/mo.png`
+> Mo, the everyhuman: oversized round off-white head on a thin noodly stick body, small black dot eyes, a single thick marker eyebrow per eye, small stick nose, simple line mouth, two short messy tufts of black ink hair. Soft grey hoodie, jogger pants, white sneakers. Default expression mildly tired but good-natured.
+
+### Bee → `characters/refs/bee.png`
+> Bee, the overthinker: round off-white head, small dot eyes, thin marker eyebrows angled up in worry, a small high messy bun of scribbly black hair. Oversized mustard-yellow cardigan over a tee, leggings; clutching a mug with both hands. Slightly hunched, tense, alert posture.
+
+### Gus → `characters/refs/gus.png`
+> Gus, the avoider: round off-white head, heavy half-lidded calm eyes, flat relaxed line mouth, a flop of black hair over the forehead, hood up on a faded green hoodie, sweatpants, socks. Permanently slouched / half-horizontal, low-energy body language.
+
+### Pip → `characters/refs/pip.png`
+> Pip, the dog: small scruffy doodle dog, off-white with one grey ear patch, oval head, black dot eyes under flat unimpressed marker brows, short legs, a single curl of tail. Calm, deadpan, judging expression. (For the sheet, show sitting + the three expressions.)
+
+### Ogg, the Ancient Brain → `characters/refs/ogg.png`
+> Ogg, the ancient brain: a small stocky caveman, off-white round head with a heavy single thick marker brow, wild scribbly hair, a rough fur loincloth, gripping a little wooden club. Wide alarmed eyes, braced for danger.
+
+### Nib, the Snack Goblin → `characters/refs/nib.png`
+> Nib, the snack goblin: a tiny gremlin-ish impulse creature, off-white with big round hungry eyes, a wide toothy grin, two little pointed ears, stubby limbs. Mischievous, twitchy, gleeful.
+
+### Logic → `characters/refs/logic.png`
+> Logic: round off-white head, thin rectangular glasses, a slightly-too-big cheap grey blazer over a plain shirt with a tie knotted askew, clutching a small dry-erase board (blank for the sheet). Slumped shoulders, earnest and deflated expression, one hand half-raised as if to speak. (For the sheet, show the standing pose plus the three expressions — the dry-erase board can carry a small crossed-out check mark in the CONTENT shot.)
+
+### Ren → `characters/refs/ren.png`
+> Ren: round off-white head, short choppy dark hair with a single stray cowlick, a cardigan over a collared shirt, a canvas tote bag slung crossbody and visibly overstuffed. Warm, slightly distracted expression, hands mid-gesture even at rest. (For the sheet, show the standing pose with the tote plus the three expressions.)
+
+### The Naturalist → `characters/refs/naturalist.png`
+> The Naturalist: a calm stick figure in a khaki safari hat and vest, holding a clipboard and tiny binoculars. Off-white round head, gentle attentive expression, neat posture. (For the sheet, the standing pose can peer through the binoculars.)
+
+### The Herd → `characters/refs/herd.png`
+> The Herd: a small crowd of 3–6 generic background stick people, off-white round heads, simple varied modern clothes in muted desaturated tones, no strong individual identity, mild uniform expressions. (A group line-up; this is a crowd template, not one figure.)

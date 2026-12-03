@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "project": {
+    "name": "test-run-03",
+    "outputFolder": "renders/test03",
+    "aspectRatio": "16:9",
+    "defaults": {
+      "interPromptDelayMs": 6000,
+      "retries": 1,
+      "timeoutMs": 120000
+    }
+  },
+  "prompts": [
+    {
+      "id": "shot_01",
+      "filename": "shot_01",
+      "prompt": "A red hot air balloon drifting over green rolling hills at sunrise, soft morning mist, photorealistic"
+    },
+    {
+      "id": "shot_02",
+      "filename": "shot_02",
+      "prompt": "A neon-lit ramen shop on a rainy Tokyo street at night, reflections on wet pavement, cinematic"
+    },
+    {
+      "id": "shot_03",
+      "filename": "shot_03",
+      "prompt": "A snowy mountain cabin with warm glowing windows under a starry sky and aurora, wide shot"
+    }
+  ]
+}

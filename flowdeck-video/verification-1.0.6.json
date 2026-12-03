@@ -1,0 +1,550 @@
+{
+  "version": "1.0.6",
+  "date": "2026-10-08",
+  "inputLog": "C:\\Users\\ALLTRON\\Downloads\\flowdeck-video-log (6).json",
+  "inputLogSHA256": "f27584075bd533ba45e34f7581a81f7729bf943dcf9d4adc7ceb105083b9ac6b",
+  "exportedVersion": "1.0.5",
+  "job": "TC006-Hidden-Earthworks-motion",
+  "status": "paused",
+  "errorCode": "RESULT_UNAVAILABLE",
+  "finding": "Both manually selected canopy clips were saved by 1.0.5. The next x2 survey-drone submission recorded zero rendering traces, then required explicit selection; old completed cards were excluded.",
+  "boundary": "The log contains no in-progress DOM snapshot, so the exact missed placeholder/label is unknown. Source review establishes that 1.0.5 only watched existing video components and narrow progress labels inside them.",
+  "savedClips": [
+    {
+      "promptId": "HE01-canopy-motion",
+      "path": "C:\\Users\\ALLTRON\\channel\\channels\\throughcut\\content\\production\\jre-2051-hancock-amazon-hidden-earthworks\\shorts\\hidden-earthworks\\revision-2026-10-07\\flowdeck\\videos\\HE01-canopy-motion-02.mp4",
+      "receipt": {
+        "path": "flowdeck/videos/HE01-canopy-motion-02.mp4",
+        "bytes": 1716443,
+        "hash": "1a8a03895b1803e0d1ba3628778821a93c93b89ef02522024bb6b51a372df30c",
+        "width": 720,
+        "height": 1280,
+        "duration": 6.013968
+      },
+      "exists": true,
+      "ownerKind": "manual-selection",
+      "actualBytes": 1716443,
+      "actualHash": "1a8a03895b1803e0d1ba3628778821a93c93b89ef02522024bb6b51a372df30c",
+      "receiptMatched": true,
+      "ffprobeExitCode": 0,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 720,
+            "height": 1280,
+            "duration": "6.000000"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "duration": "6.013968"
+          }
+        ],
+        "format": {
+          "duration": "6.013968"
+        }
+      }
+    },
+    {
+      "promptId": "HE01-canopy-motion",
+      "path": "C:\\Users\\ALLTRON\\channel\\channels\\throughcut\\content\\production\\jre-2051-hancock-amazon-hidden-earthworks\\shorts\\hidden-earthworks\\revision-2026-10-07\\flowdeck\\videos\\HE01-canopy-motion-03.mp4",
+      "receipt": {
+        "path": "flowdeck/videos/HE01-canopy-motion-03.mp4",
+        "bytes": 2003975,
+        "hash": "c2548a6b22d56e61aee7b80b698fcacecee7e1b9e3d5ba1d69c282d4c74a1dd1",
+        "width": 720,
+        "height": 1280,
+        "duration": 6.013968
+      },
+      "exists": true,
+      "ownerKind": "manual-selection",
+      "actualBytes": 2003975,
+      "actualHash": "c2548a6b22d56e61aee7b80b698fcacecee7e1b9e3d5ba1d69c282d4c74a1dd1",
+      "receiptMatched": true,
+      "ffprobeExitCode": 0,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 720,
+            "height": 1280,
+            "duration": "6.000000"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "duration": "6.013968"
+          }
+        ],
+        "format": {
+          "duration": "6.013968"
+        }
+      }
+    }
+  ],
+  "prompts": [
+    {
+      "id": "HE01-canopy-motion",
+      "state": "done",
+      "results": 2,
+      "submissionToken": "dd072170-d4b0-40ed-84f7-446de8b26b17",
+      "pendingTraces": 0
+    },
+    {
+      "id": "HE02-survey-drone-motion",
+      "state": "waiting",
+      "results": 0,
+      "submissionToken": "8ebc2d62-846d-4022-bf49-3d2b67e98f4b",
+      "pendingTraces": 0
+    }
+  ],
+  "events": [
+    {
+      "ts": 1791462774418,
+      "event": "trusted_input_ready",
+      "detail": {
+        "detail": {
+          "freshAttachment": true,
+          "viewport": "1699x888"
+        }
+      }
+    },
+    {
+      "ts": 1791462778557,
+      "event": "selected_preview_handoff",
+      "detail": {
+        "resultId": "fe13105c-d303-4201-9693-210f33a5d8f1",
+        "node": "4d1d3c59-9c0e-4bea-987f-a26fdb6c78d4:1"
+      }
+    },
+    {
+      "ts": 1791462780660,
+      "event": "tile_fetch_unavailable",
+      "detail": {
+        "error": "Failed to fetch"
+      }
+    },
+    {
+      "ts": 1791462787925,
+      "event": "browser_download_ready",
+      "detail": {
+        "promptId": "HE01-canopy-motion",
+        "downloadId": 521,
+        "bytes": 1716443,
+        "association": "download-id",
+        "attribution": "same"
+      }
+    },
+    {
+      "ts": 1791462788977,
+      "event": "download_bytes_verified",
+      "detail": {
+        "promptId": "HE01-canopy-motion",
+        "downloadId": 521,
+        "bytes": 1716443
+      }
+    },
+    {
+      "ts": 1791462796263,
+      "event": "tile_fetch_unavailable",
+      "detail": {
+        "error": "Failed to fetch"
+      }
+    },
+    {
+      "ts": 1791462802475,
+      "event": "browser_download_ready",
+      "detail": {
+        "promptId": "HE01-canopy-motion",
+        "downloadId": 522,
+        "bytes": 2003975,
+        "association": "download-id",
+        "attribution": "same"
+      }
+    },
+    {
+      "ts": 1791462803027,
+      "event": "download_bytes_verified",
+      "detail": {
+        "promptId": "HE01-canopy-motion",
+        "downloadId": 522,
+        "bytes": 2003975
+      }
+    },
+    {
+      "ts": 1791462807419,
+      "event": "video_setup_probe",
+      "detail": {
+        "detail": {
+          "version": "1.0.5",
+          "ok": true,
+          "missing": [],
+          "mode": "frames",
+          "settings": {
+            "readable": true,
+            "text": "Video \u00b7 720p \u00b7 6s crop_9_16 x2",
+            "durationSeconds": 6,
+            "outputsPerPrompt": 2,
+            "aspectRatio": "9:16"
+          },
+          "settingsPolicy": "use-current-flow-settings",
+          "modeEvidence": "start/end/swap controls",
+          "projectPath": "/u/2/project/efeb7097-7b52-4c5f-a462-12b947c2f1fa",
+          "currentProjectId": "efeb7097-7b52-4c5f-a462-12b947c2f1fa",
+          "expectedProjectId": null,
+          "labels": [
+            "Start",
+            "Swap first and last frames",
+            "End",
+            "Agent",
+            "Settings trigger",
+            "Start generation"
+          ],
+          "controls": [
+            {
+              "aria": null,
+              "text": "Start",
+              "role": null,
+              "selected": null,
+              "pressed": null
+            },
+            {
+              "aria": "Swap first and last frames",
+              "text": "swap_horiz",
+              "role": null,
+              "selected": null,
+              "pressed": null
+            },
+            {
+              "aria": null,
+              "text": "End",
+              "role": null,
+              "selected": null,
+              "pressed": null
+            },
+            {
+              "aria": null,
+              "text": "Agent",
+              "role": null,
+              "selected": null,
+              "pressed": "false"
+            },
+            {
+              "aria": "Settings trigger",
+              "text": "Video \u00b7 720p \u00b7 6s crop_9_16 x2",
+              "role": null,
+              "selected": null,
+              "pressed": null
+            },
+            {
+              "aria": "Start generation",
+              "text": "arrow_forward",
+              "role": null,
+              "selected": null,
+              "pressed": null
+            }
+          ],
+          "startThumbnails": 0,
+          "endThumbnails": 0,
+          "videoCount": 6
+        }
+      }
+    },
+    {
+      "ts": 1791462824852,
+      "event": "video_frame_identity",
+      "detail": {
+        "detail": {
+          "ok": true,
+          "method": "flow-media-id",
+          "selectedMediaId": "3675a282-31c8-4fcb-86bc-619862172853",
+          "attachedMediaId": "3675a282-31c8-4fcb-86bc-619862172853"
+        }
+      }
+    },
+    {
+      "ts": 1791462824852,
+      "event": "video_start_frame_attached",
+      "detail": {
+        "detail": {
+          "filename": "HE02-survey-drone-01.jpg",
+          "verified": true,
+          "method": "flow-media-id"
+        }
+      }
+    },
+    {
+      "ts": 1791462825439,
+      "event": "video_frame_identity",
+      "detail": {
+        "detail": {
+          "ok": true,
+          "method": "flow-media-id",
+          "selectedMediaId": "3675a282-31c8-4fcb-86bc-619862172853",
+          "attachedMediaId": "3675a282-31c8-4fcb-86bc-619862172853"
+        }
+      }
+    },
+    {
+      "ts": 1791462825443,
+      "event": "video_setup_probe",
+      "detail": {
+        "detail": {
+          "version": "1.0.5",
+          "ok": true,
+          "missing": [],
+          "mode": "frames",
+          "settings": {
+            "readable": true,
+            "text": "Video \u00b7 720p \u00b7 6s crop_9_16 x2",
+            "durationSeconds": 6,
+            "outputsPerPrompt": 2,
+            "aspectRatio": "9:16"
+          },
+          "settingsPolicy": "use-current-flow-settings",
+          "modeEvidence": "start/end/swap controls",
+          "projectPath": "/u/2/project/efeb7097-7b52-4c5f-a462-12b947c2f1fa",
+          "currentProjectId": "efeb7097-7b52-4c5f-a462-12b947c2f1fa",
+          "expectedProjectId": null,
+          "labels": [
+            "Image ingredient",
+            "Swap first and last frames",
+            "End",
+            "Clear prompt",
+            "Agent",
+            "Settings trigger",
+            "Start generation"
+          ],
+          "controls": [
+            {
+              "aria": "Image ingredient",
+              "text": "cancel",
+              "role": null,
+              "selected": null,
+              "pressed": null
+            },
+            {
+              "aria": "Swap first and last frames",
+              "text": "swap_horiz",
+              "role": null,
+              "selected": null,
+              "pressed": null
+            },
+            {
+              "aria": null,
+              "text": "End",
+              "role": null,
+              "selected": null,
+              "pressed": null
+            },
+            {
+              "aria": "Clear prompt",
+              "text": "close",
+              "role": null,
+              "selected": null,
+              "pressed": null
+            },
+            {
+              "aria": null,
+              "text": "Agent",
+              "role": null,
+              "selected": null,
+              "pressed": "false"
+            },
+            {
+              "aria": "Settings trigger",
+              "text": "Video \u00b7 720p \u00b7 6s crop_9_16 x2",
+              "role": null,
+              "selected": null,
+              "pressed": null
+            },
+            {
+              "aria": "Start generation",
+              "text": "arrow_forward",
+              "role": null,
+              "selected": null,
+              "pressed": null
+            }
+          ],
+          "startThumbnails": 1,
+          "endThumbnails": 0,
+          "videoCount": 6
+        }
+      }
+    },
+    {
+      "ts": 1791462827049,
+      "event": "generation_observation_started",
+      "detail": {
+        "promptId": "HE02-survey-drone-motion",
+        "historicalVideos": 6
+      }
+    },
+    {
+      "ts": 1791462827714,
+      "event": "results_checkpointed",
+      "detail": {
+        "promptId": "HE02-survey-drone-motion",
+        "count": 0,
+        "rendering": 0,
+        "ownership": "render-transition"
+      }
+    },
+    {
+      "ts": 1791462827714,
+      "event": "unclaimed_gallery_cards_ignored",
+      "detail": {
+        "promptId": "HE02-survey-drone-motion",
+        "missingHistory": 4,
+        "unclaimedReady": 4
+      }
+    },
+    {
+      "ts": 1791462869692,
+      "event": "unclaimed_gallery_cards_ignored",
+      "detail": {
+        "promptId": "HE02-survey-drone-motion",
+        "missingHistory": 4,
+        "unclaimedReady": 5
+      }
+    },
+    {
+      "ts": 1791462880360,
+      "event": "unclaimed_gallery_cards_ignored",
+      "detail": {
+        "promptId": "HE02-survey-drone-motion",
+        "missingHistory": 4,
+        "unclaimedReady": 6
+      }
+    },
+    {
+      "ts": 1791462888008,
+      "event": "recovery_picker_opened",
+      "detail": {
+        "promptId": "HE02-survey-drone-motion",
+        "available": 6,
+        "remaining": 0
+      }
+    },
+    {
+      "ts": 1791462932974,
+      "event": "results_checkpointed",
+      "detail": {
+        "promptId": "HE02-survey-drone-motion",
+        "count": 0,
+        "rendering": 0,
+        "ownership": "render-transition"
+      }
+    },
+    {
+      "ts": 1791462932975,
+      "event": "unclaimed_gallery_cards_ignored",
+      "detail": {
+        "promptId": "HE02-survey-drone-motion",
+        "missingHistory": 4,
+        "unclaimedReady": 6
+      }
+    },
+    {
+      "ts": 1791462933116,
+      "event": "recovery_picker_opened",
+      "detail": {
+        "promptId": "HE02-survey-drone-motion",
+        "available": 6,
+        "remaining": 0
+      }
+    }
+  ],
+  "changes": [
+    "Observe explicit generation progress throughout a card, including placeholders without a finished flow-video-tile.",
+    "Recognize percentage spacing/decimals, generation labels and determinate ARIA/HTML progress; generic indeterminate spinners remain insufficient.",
+    "Follow the observed outer placeholder through completion; require an actual completed video, preserve removal/component/provider-ID guards and exact-alias reconnection.",
+    "Snapshot recognized and unrecognized card structure/progress when no generation trace is observed.",
+    "Accurate missing-trace Resume message; manual selection updates the observed count.",
+    "Retain the successful 1.0.5 preview capture/download/writer, duplicate checks and paid submission checkpoints."
+  ],
+  "syntaxParsing": [
+    {
+      "file": "src/core.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/engine.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/files.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/flow.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/panel.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/reference.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/selectors.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/storage.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/trusted-input.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/worker.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    }
+  ],
+  "manifestParsed": true,
+  "preservedImageFiles": 31,
+  "changedImageFiles": [],
+  "automatedTestsRun": false,
+  "automatedTestsAddedOrChanged": false,
+  "computerUse": false,
+  "agentPaidGeneration": false,
+  "liveAcceptance": {
+    "1.0.5": "Owner-run capture/download/verified writes of both explicitly selected canopy clips accepted. Automatic next-prompt generation attribution failed.",
+    "1.0.6": "Fresh-generation placeholder observation pending owner-run confirmation. Existing survey-drone videos need explicit selection because their progress was never recorded."
+  },
+  "backup": "backups/flowdeck-video-1.0.5-before-generation-placeholder-fix-20261008/flowdeck-video",
+  "sourceSHA256": {
+    "src/core.js": "a08d3d0b0ef4d77f471eb7c7321733a0cf70012cf3f2ac97292fb30e979065c5",
+    "src/engine.js": "9d5f8d34bf342ae5e124b41bfaf081c9ab8c40dfaa0056a5f352cd8ec451a382",
+    "src/files.js": "b0d4c989517447e5e1c8b650d207c9bb78b3cb103ecf575d244cf1df76a05987",
+    "src/flow.js": "fcc3d8934c1b80d8e893efca8695b1b02a9e166d6fd2df202bbc90e531883d46",
+    "src/panel.js": "3764363dcdac129e8bb3456c5839067ca13366cdfe82b4a311fa3674a685954d",
+    "src/reference.js": "d8ad7d20710d1e65ee5af5609c817ee5b31dfc9c238f36fdfacd5bbac29221b6",
+    "src/selectors.js": "0a2b11f738b6c1947e8cb7607199d10ede9a264d779a9b9ac03a261173338c5a",
+    "src/storage.js": "1010d1ae24304cd64ff72441ff55f17a7d744bd8e5690c59b8f6a857c8606309",
+    "src/trusted-input.js": "c7d5f363ccaa65b0df438725769ef9b5b395a0d18eff3d6cfc3315d7a42b3d41",
+    "src/worker.js": "b3f500d36bc1f97a563de6044975bef62c7761be4f3f4083d566fd8108df72a2"
+  },
+  "manifestSHA256": "be3f665f8e7258b68ea8390a9fe3aeb3d7a690ab3ea50c73dd91d1bc49b66c9e"
+}

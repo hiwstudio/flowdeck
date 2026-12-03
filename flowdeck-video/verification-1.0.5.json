@@ -1,0 +1,165 @@
+{
+  "version": "1.0.5",
+  "date": "2026-10-08",
+  "inputLog": "C:\\Users\\ALLTRON\\Downloads\\flowdeck-video-log (5).json",
+  "inputLogSHA256": "aa8169d757c778ec0416ffa1ea7b0e0e130b8d3a7792de31f6376808b3cde9ca",
+  "exportedVersion": "1.0.4",
+  "job": "TC006-Hidden-Earthworks-motion",
+  "status": "paused",
+  "errorCode": "RESULT_UNAVAILABLE",
+  "prompts": [
+    {
+      "id": "HE01-canopy-motion",
+      "state": "collecting",
+      "selectedResults": 2,
+      "savedResults": 0,
+      "submissionToken": "dd072170-d4b0-40ed-84f7-446de8b26b17"
+    },
+    {
+      "id": "HE02-survey-drone-motion",
+      "state": "queued",
+      "selectedResults": 0,
+      "savedResults": 0,
+      "submissionToken": null
+    }
+  ],
+  "latestEvents": [
+    {
+      "ts": 1791461930996,
+      "event": "recovery_picker_opened",
+      "detail": {
+        "promptId": "HE01-canopy-motion",
+        "available": 3,
+        "remaining": 4
+      }
+    },
+    {
+      "ts": 1791461958649,
+      "event": "clips_selected",
+      "detail": {
+        "promptId": "HE01-canopy-motion",
+        "previous": 5,
+        "selected": 2,
+        "replaceSaved": true
+      }
+    },
+    {
+      "ts": 1791461965940,
+      "event": "trusted_input_ready",
+      "detail": {
+        "detail": {
+          "freshAttachment": true,
+          "viewport": "1699x888"
+        }
+      }
+    },
+    {
+      "ts": 1791461983193,
+      "event": "control_unavailable",
+      "detail": {
+        "action": "DOUBLE_CLICK",
+        "purpose": "DOUBLE_CLICK",
+        "menu": []
+      }
+    },
+    {
+      "ts": 1791461983196,
+      "event": "source_route_unavailable",
+      "detail": {
+        "error": "Flow\u2019s DOUBLE_CLICK control did not become ready. The generated videos are kept."
+      }
+    },
+    {
+      "ts": 1791461991336,
+      "event": "recovery_picker_opened",
+      "detail": {
+        "promptId": "HE01-canopy-motion",
+        "available": 1,
+        "remaining": 2
+      }
+    }
+  ],
+  "finding": "After explicit selection of two canopy clips, capture timed out finding the DOUBLE_CLICK target and then the selected gallery card. No new browser download or save receipt was recorded after this selection.",
+  "boundary": "Aliases are redacted and no DOM snapshot exists. The exact live disappearance mechanism is not established. Source review identifies the thumbnail-to-preview lookup gap, overly narrow component scope, and custom-host geometry dependency.",
+  "changes": [
+    "Guarded continuous capture binding from an exact selected video into its hover preview; removals, provider-ID changes and conflicting identities invalidate it.",
+    "Posters, decoded video sources and controls are scoped to one video card, excluding nested cards and pickers.",
+    "Visible child geometry can target a custom component with no box; decoded preview readiness waits up to eight seconds.",
+    "Failure diagnostics retain alias kinds/fingerprints and player metadata without exposing media URLs.",
+    "Existing source/hash duplicate rejection, exact alias recovery, paid submission checkpoints and verified file writing are retained."
+  ],
+  "syntaxParsing": [
+    {
+      "file": "src/core.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/engine.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/files.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/flow.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/panel.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/reference.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/selectors.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/storage.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/trusted-input.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/worker.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    }
+  ],
+  "manifestParsed": true,
+  "preservedImageFiles": 31,
+  "changedImageFiles": [],
+  "automatedTestsRun": false,
+  "automatedTestsAddedOrChanged": false,
+  "computerUse": false,
+  "agentPaidGeneration": false,
+  "liveAcceptance": "Pending owner-run reload/refresh and Resume of the existing two selected canopy clips; second prompt remains queued.",
+  "backup": "backups/flowdeck-video-1.0.4-before-preview-binding-fix-20261008/flowdeck-video",
+  "sourceSHA256": {
+    "src/core.js": "a11dba01d5f5e55fc75b03981a4962413f20f5bf5f214d861792c7d1fdc48913",
+    "src/engine.js": "9d5f8d34bf342ae5e124b41bfaf081c9ab8c40dfaa0056a5f352cd8ec451a382",
+    "src/files.js": "b0d4c989517447e5e1c8b650d207c9bb78b3cb103ecf575d244cf1df76a05987",
+    "src/flow.js": "7bbd12aa382a30eb5904236291501a7d6537e7281d5c67e1965114acf78fbc49",
+    "src/panel.js": "fe9099159ab38d2e793467cd7fe28dbb64aa6ebcca9764dbaf461f855e8b51a7",
+    "src/reference.js": "d8ad7d20710d1e65ee5af5609c817ee5b31dfc9c238f36fdfacd5bbac29221b6",
+    "src/selectors.js": "0a2b11f738b6c1947e8cb7607199d10ede9a264d779a9b9ac03a261173338c5a",
+    "src/storage.js": "1010d1ae24304cd64ff72441ff55f17a7d744bd8e5690c59b8f6a857c8606309",
+    "src/trusted-input.js": "c7d5f363ccaa65b0df438725769ef9b5b395a0d18eff3d6cfc3315d7a42b3d41",
+    "src/worker.js": "b3f500d36bc1f97a563de6044975bef62c7761be4f3f4083d566fd8108df72a2"
+  },
+  "manifestSHA256": "d89e155e2741df06db395781107689c053ed3f7d5b93c1788b9fc9385a7c5cc6"
+}

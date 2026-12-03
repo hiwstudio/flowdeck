@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 2,
+  "project": {
+    "name": "hiw-character-refs",
+    "outputFolder": "hiw/characters/refs",
+    "aspectRatio": "1:1",
+    "defaults": {
+      "interPromptDelayMs": 6000,
+      "retries": 1,
+      "timeoutMs": 120000
+    }
+  },
+  "prompts": [
+    {
+      "id": "mo",
+      "filename": "mo",
+      "prompt": "Flat 2D minimalist doodle character design, thin black marker linework, consistent line weight, hand-drawn sketch style, NOT a realistic human body — flat cartoon proportions only. Mo, the everyhuman: oversized round off-white head on a thin noodly stick body, small black dot eyes, a single thick marker eyebrow per eye, small stick nose, simple line mouth, two short messy tufts of black ink hair. Soft grey hoodie, jogger pants, white sneakers. Default expression mildly tired but good-natured. Full body character reference pose, facing forward, centered in frame. Plain solid white background, no scenery, no props, no shadows, no text, no watermark, character reference sheet style."
+    },
+    {
+      "id": "bee",
+      "filename": "bee",
+      "prompt": "Flat 2D minimalist doodle character design, thin black marker linework, consistent line weight, hand-drawn sketch style, NOT a realistic human body — flat cartoon proportions only. Bee, the overthinker: oversized round off-white head on a thin noodly stick body, small dot eyes, thin marker eyebrows angled up in worry, a small high messy bun of scribbly black hair. Oversized mustard-yellow cardigan over a tee, leggings; clutching a mug with both hands. Slightly hunched, tense, alert posture. Full body character reference pose, facing forward, centered in frame. Plain solid white background, no scenery, no props, no shadows, no text, no watermark, character reference sheet style."
+    },
+    {
+      "id": "gus",
+      "filename": "gus",
+      "prompt": "Flat 2D minimalist doodle character design, thin black marker linework, consistent line weight, hand-drawn sketch style, NOT a realistic human body — flat cartoon proportions only. Gus, the avoider: oversized round off-white head on a thin noodly stick body, heavy half-lidded calm eyes, flat relaxed line mouth, a flop of black hair over the forehead, hood up on a faded green hoodie, sweatpants, socks. Permanently slouched, half-horizontal, low-energy body language. Full body character reference pose, centered in frame. Plain solid white background, no scenery, no props, no shadows, no text, no watermark, character reference sheet style."
+    },
+    {
+      "id": "pip",
+      "filename": "pip",
+      "prompt": "Flat 2D minimalist doodle character design, thin black marker linework, consistent line weight, hand-drawn sketch style, matching the same simple doodle style as the human characters in this series. Pip, the dog: small scruffy doodle dog, off-white with one grey ear patch, oval head, black dot eyes under flat unimpressed marker brows, short stick legs, a single curl of tail. Calm, deadpan, judging expression. Sitting pose, full body, centered in frame. Plain solid white background, no scenery, no props, no shadows, no text, no watermark, character reference sheet style."
+    },
+    {
+      "id": "ogg",
+      "filename": "ogg",
+      "prompt": "Flat 2D minimalist doodle character design, thin black marker linework, consistent line weight, hand-drawn sketch style, NOT a realistic human body — flat cartoon proportions only. Ogg, the ancient brain: a small stocky caveman, oversized round off-white head with a heavy single thick marker brow, wild scribbly hair, thin noodly stick limbs, a rough fur loincloth, gripping a little wooden club. Wide alarmed dot eyes, braced for danger. Full body character reference pose, centered in frame. Plain solid white background, no scenery, no props, no shadows, no text, no watermark, character reference sheet style."
+    },
+    {
+      "id": "nib",
+      "filename": "nib",
+      "prompt": "Flat 2D minimalist doodle character design, thin black marker linework, consistent line weight, hand-drawn sketch style, NOT a realistic body — flat cartoon proportions only. Nib, the snack goblin: a tiny gremlin-ish impulse creature, off-white with big round hungry dot eyes, a wide toothy grin, two little pointed ears, stubby noodly limbs. Mischievous, twitchy, gleeful. Full body character reference pose, centered in frame. Plain solid white background, no scenery, no props, no shadows, no text, no watermark, character reference sheet style."
+    },
+    {
+      "id": "logic",
+      "filename": "logic",
+      "prompt": "Flat 2D minimalist doodle character design, thin black marker linework, consistent line weight, hand-drawn sketch style, NOT a realistic human body — flat cartoon proportions only. Logic: oversized round off-white head on a thin noodly stick body, thin rectangular glasses, a slightly-too-big cheap grey blazer over a plain shirt with a tie knotted askew, clutching a small blank dry-erase board. Slumped shoulders, earnest and deflated expression, one hand half-raised as if to speak. Full body character reference pose, standing, centered in frame. Plain solid white background, no scenery, no extra props, no shadows, no text, no watermark, character reference sheet style."
+    },
+    {
+      "id": "ren",
+      "filename": "ren",
+      "prompt": "Flat 2D minimalist doodle character design, thin black marker linework, consistent line weight, hand-drawn sketch style, NOT a realistic human body — flat cartoon proportions only. Ren: oversized round off-white head on a thin noodly stick body, short choppy dark hair with a single stray cowlick, a cardigan over a collared shirt, a canvas tote bag slung crossbody and visibly overstuffed. Warm, slightly distracted expression, hands mid-gesture even at rest. Full body character reference pose, standing, centered in frame. Plain solid white background, no scenery, no extra props, no shadows, no text, no watermark, character reference sheet style."
+    },
+    {
+      "id": "naturalist",
+      "filename": "naturalist",
+      "prompt": "Flat 2D minimalist doodle character design, thin black marker linework, consistent line weight, hand-drawn sketch style, NOT a realistic human body — flat cartoon proportions only. The Naturalist: a calm stick figure in a khaki safari hat and vest, oversized round off-white head on a thin noodly stick body, holding a clipboard and tiny binoculars. Gentle attentive dot-eyed expression, neat posture. Full body character reference pose, standing, centered in frame. Plain solid white background, no scenery, no extra props, no shadows, no text, no watermark, character reference sheet style."
+    },
+    {
+      "id": "herd",
+      "filename": "herd",
+      "prompt": "Flat 2D minimalist doodle character design, thin black marker linework, consistent line weight, hand-drawn sketch style, matching the same flat cartoon proportions as the other characters in this series — NOT realistic human bodies. The Herd: a small crowd of 3 to 6 generic background stick people, oversized round off-white heads on thin noodly stick bodies, simple varied modern clothes in muted desaturated tones, no strong individual identity, mild uniform dot-eyed expressions. Group line-up, full bodies visible, centered in frame. Plain solid white background, no scenery, no props, no shadows, no text, no watermark, character reference sheet style."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "date": "2026-10-08",
+  "extension": "FLOWDECK image",
+  "version": "0.4.5",
+  "request": "Add Reset to the image extension so the user can load the JSON again for a fresh run.",
+  "backup": "C:\\Users\\ALLTRON\\FlowDeck\\backups\\flowdeck-image-0.4.4-before-reset-button-20261008\\flowdeck",
+  "changes": [
+    "Reset clears hot job metadata, prompt records and remembered saveRoot after confirmation; keeps saved files, Flow media and logs.",
+    "Reset is blocked until the current generation/save/checkpoint finishes; UI and orchestrator serialize job actions.",
+    "Reset waits for the IndexedDB transaction commit and restores hot metadata if the transaction fails.",
+    "Download acknowledgments carry a unique requestId so an old acknowledgment cannot settle a fresh run with the same prompt ID.",
+    "Empty panel clears counters, ETA and banners; logs remain exportable."
+  ],
+  "syntaxChecks": [
+    {
+      "file": "src/background/service-worker.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/content/actuator/completion-detector.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/content/actuator/flow-actuator.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/content/actuator/selectors.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/content/mount.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/content/orchestrator.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/content/panel/panel.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/lib/db.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/lib/folder.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/lib/logger.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/lib/messaging.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/lib/schema.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/lib/store.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/lib/types.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    }
+  ],
+  "syntaxPassed": true,
+  "manifestParsed": true,
+  "changedFromImage044": [
+    "README.md",
+    "manifest.json",
+    "src/background/service-worker.js",
+    "src/content/orchestrator.js",
+    "src/content/panel/panel.css",
+    "src/content/panel/panel.html",
+    "src/content/panel/panel.js",
+    "src/lib/db.js",
+    "src/lib/types.js"
+  ],
+  "preservedImageSettingsAndCaptureFiles": {
+    "src/content/actuator/completion-detector.js": true,
+    "src/content/actuator/selectors.js": true,
+    "src/content/actuator/flow-actuator.js": true,
+    "src/lib/schema.js": true,
+    "src/lib/folder.js": true
+  },
+  "video": {
+    "version": "1.0.6",
+    "comparedFiles": 28,
+    "changedFiles": [],
+    "identicalToWorkingBackup": true
+  },
+  "testsRun": false,
+  "testsChanged": false,
+  "computerUse": false,
+  "paidGeneration": false,
+  "liveResetAcceptance": "pending owner reload and use",
+  "sourceSha256": {
+    "src/background/service-worker.js": "02dfbd38b10df7b9caeefd0c6b0941c63e6453d346b9ff8e07630390fa4fd167",
+    "src/content/actuator/completion-detector.js": "37e1c635daac73991ca2de65c7458530794e503473c120adc96f07590f4d7786",
+    "src/content/actuator/flow-actuator.js": "20449e8d1a4aa9d17dd1b81d9104b11dd5b31b86a2603fe8571e86a13659f45b",
+    "src/content/actuator/selectors.js": "cf545218d0312ba46b6e01cf649e2318c0949c3b0e5e284d103d8bffc689495d",
+    "src/content/mount.js": "c1a11c3f431d63a60bab91bb9249a1d2bc1cbe7a0733fe45ad38726d16c6f94e",
+    "src/content/orchestrator.js": "66b19fda77e8449fb38a35c158a0f075381d1abc41b84a516c917d5b6d61176c",
+    "src/content/panel/panel.js": "f030f8b6ed5f89129bf3c965b17a0ab96bec07c4064fa62afc652ca69677c144",
+    "src/lib/db.js": "1e57c2c03264563f1caffbd3229822f25fa5c0d8f0ca392e026d909071e34247",
+    "src/lib/folder.js": "b996cc1e1c800b37c16cc9a66b57cd1287f360a93ceb34d887319e4fefe12a29",
+    "src/lib/logger.js": "739e6926a6867005a3d53c0a2c4f3a11a4a47a04f38d19fb05d0b1cb6e8a1d16",
+    "src/lib/messaging.js": "433e3dca1e6c6d78ec91df1f66900f36630c125d1579120ed70e5aad131911b4",
+    "src/lib/schema.js": "09631d5683f554d8d71a118269d35418c28dd4a6d0f2c2b7a37dec72c2c243a5",
+    "src/lib/store.js": "7964d4ea923f2e2e05405c1fa1c76deef12db77a6ac7080c9cb9a3851d03ab5b",
+    "src/lib/types.js": "4d1749d74c2cac53fc753d05c5abad84cf48895f113f08abf8a450aa40d1648a"
+  },
+  "manifestSha256": "379d8dd976e9713e01caf1d6091d031a7759784392868d7823a6fd4229a334c3"
+}

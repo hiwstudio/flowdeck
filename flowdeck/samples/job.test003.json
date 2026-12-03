@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "project": {
+    "name": "test-run-03",
+    "outputFolder": "renders/test003",
+    "aspectRatio": "16:9",
+    "defaults": {
+      "interPromptDelayMs": 6000,
+      "retries": 1,
+      "timeoutMs": 120000
+    }
+  },
+  "prompts": [
+    {
+      "id": "shot_01",
+      "filename": "shot_01",
+      "prompt": "A futuristic floating city above the clouds during golden hour, sleek glass skyscrapers, flying vehicles, ultra-realistic, cinematic lighting"
+    },
+    {
+      "id": "shot_02",
+      "filename": "shot_02",
+      "prompt": "An ancient jungle temple reclaimed by nature, massive stone statues covered in vines, rays of sunlight piercing through dense foliage, photorealistic"
+    },
+    {
+      "id": "shot_03",
+      "filename": "shot_03",
+      "prompt": "A lone astronaut standing on an alien planet with glowing crystal formations, two giant moons in the sky, dramatic atmosphere, highly detailed, cinematic"
+    }
+  ]
+}

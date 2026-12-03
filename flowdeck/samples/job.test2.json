@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "project": {
+    "name": "test-run-02",
+    "outputFolder": "renders/test02",
+    "aspectRatio": "16:9",
+    "defaults": {
+      "interPromptDelayMs": 6000,
+      "retries": 1,
+      "timeoutMs": 120000
+    }
+  },
+  "prompts": [
+    {
+      "id": "shot_02",
+      "filename": "shot_02",
+      "prompt": "A cozy bookstore interior at night, warm lamplight, tall shelves, a cat sleeping on the counter"
+    },
+    {
+      "id": "shot_03",
+      "filename": "shot_03",
+      "prompt": "An astronaut floating above Earth, city lights visible on the dark side of the planet, cinematic"
+    }
+  ]
+}

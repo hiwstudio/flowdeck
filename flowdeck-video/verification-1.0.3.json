@@ -1,0 +1,80 @@
+{
+  "version": "1.0.3",
+  "date": "2026-10-07",
+  "inputLog": "C:/Users/ALLTRON/Downloads/flowdeck-video-log (2).json",
+  "finding": "Gallery recovery succeeded for both results. A source MP4 was downloaded but rejected by a redundant ownership/filename check before the byte reader ran. The subsequent native Download control timed out. The log does not show which redundant subcheck failed.",
+  "existingDownload": {
+    "path": "C:/Users/ALLTRON/Downloads/FlowDeck Video/staging/7d0840b2-7cb2-4147-b69c-ca8201c6242f.mp4",
+    "bytes": 330196,
+    "sha256": "58d0a2a0a1b1e7ddaf085fb9fc2d7dec7677dc3fec5d620c49f427bc9f8be569",
+    "videoCodec": "h264",
+    "width": 360,
+    "height": 640,
+    "durationSeconds": 6.013968,
+    "fullVideoDecode": "passed"
+  },
+  "changes": [
+    "Bind direct browser downloads to their API-issued persistent ID, allow pending/renamed filenames and absent optional attribution",
+    "Keep strict staging-token, time and source checks for recovering a lost ID",
+    "Recover a completed source download immediately preceding an unused 1.0.2 native fallback",
+    "Record submission/result ownership on new tickets and preserve real conflicts",
+    "Recognize video and icon-combined native Download labels and log missing controls",
+    "Retain exact observed MP4 source aliases across gallery remount",
+    "Recover one unacquired remainder only when all other videos are independently accounted for"
+  ],
+  "checks": {
+    "javascriptSyntax": "passed",
+    "automatedTestsPassed": 57,
+    "automatedTestsFailed": 0,
+    "imageFilesUnchanged": 31,
+    "liveBrowserFinalSave": "passed: owner log (3), both final files present and SHA-256 receipts matched",
+    "computerUse": false,
+    "agentSubmittedPaidGeneration": false
+  },
+  "liveAcceptance": {
+    "inputLog": "C:/Users/ALLTRON/Downloads/flowdeck-video-log (3).json",
+    "exportedAt": "2026-10-07T21:13:34.012Z",
+    "job": "TC006-Dark-Earth-biochar-video",
+    "jobStatus": "done",
+    "promptId": "DE04-biochar-motion",
+    "promptStatus": "done",
+    "observedOutputs": 2,
+    "providerFailures": 0,
+    "finalError": null,
+    "submissionTokenPreserved": "b53086ef-f8b3-4527-9d27-ad79eda8d14d",
+    "scope": "Recovery of one existing prompt with two outputs; completed source ticket restored, second browser source download, worker local byte transfer and both final folder saves",
+    "notYetEstablished": [
+      "Fresh submission under 1.0.3",
+      "Multiple-prompt queue",
+      "Native Original size export fallback"
+    ],
+    "finalFiles": [
+      {
+        "path": "C:/Users/ALLTRON/channel/channels/throughcut/content/production/jre-2051-hancock-amazon-hidden-earthworks/shorts/dark-earth/revision-2026-10-06/flowdeck/videos/DE04-biochar-motion-01.mp4",
+        "browserDownloadId": 94,
+        "restoredCompletedTicket": true,
+        "bytes": 330196,
+        "sha256": "58d0a2a0a1b1e7ddaf085fb9fc2d7dec7677dc3fec5d620c49f427bc9f8be569",
+        "receiptHashMatched": true,
+        "videoCodec": "h264",
+        "width": 360,
+        "height": 640,
+        "durationSeconds": 6.013968,
+        "ffprobe": "passed"
+      },
+      {
+        "path": "C:/Users/ALLTRON/channel/channels/throughcut/content/production/jre-2051-hancock-amazon-hidden-earthworks/shorts/dark-earth/revision-2026-10-06/flowdeck/videos/DE04-biochar-motion-02.mp4",
+        "browserDownloadId": 96,
+        "restoredCompletedTicket": false,
+        "bytes": 324272,
+        "sha256": "c8f77e0e99263b7c6607aceddab887c2c78cb908210b2eeb3ba8987ba7ff9882",
+        "receiptHashMatched": true,
+        "videoCodec": "h264",
+        "width": 360,
+        "height": 640,
+        "durationSeconds": 6.013968,
+        "ffprobe": "passed"
+      }
+    ]
+  }
+}

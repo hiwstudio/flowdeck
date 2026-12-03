@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "FLOWDECK VIDEO",
+  "version": "1.1.0",
+  "description": "Reference-to-video batches for Google Flow with resumable generation and verified MP4 saves.",
+  "permissions": [
+    "downloads",
+    "storage",
+    "debugger"
+  ],
+  "host_permissions": [
+    "https://flow.google.com/*",
+    "file:///*"
+  ],
+  "background": {
+    "service_worker": "src/worker.js"
+  },
+  "action": {
+    "default_title": "FLOWDECK VIDEO \u2014 open queue"
+  },
+  "icons": {
+    "16": "assets/icons/icon16.png",
+    "48": "assets/icons/icon48.png",
+    "128": "assets/icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://flow.google.com/*"
+      ],
+      "js": [
+        "src/core.js",
+        "src/storage.js",
+        "src/selectors.js",
+        "src/reference.js",
+        "src/flow.js",
+        "src/files.js",
+        "src/engine.js",
+        "src/panel.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

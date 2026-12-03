@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-07",
+  "action": "Restore preserved image-only FlowDeck 0.4.3 at user request",
+  "baseline": "C:\\Users\\ALLTRON\\HIWstudio\\flowdeck-video-upgrade\\backups\\flowdeck-0.4.3-confirmed-image-before-clean-video",
+  "retiredBuild": "C:/Users/ALLTRON/FlowDeck/backups/flowdeck-0.6.11-retired-for-image-rollback-20261007/flowdeck",
+  "version": "0.4.3",
+  "baselineFiles": 31,
+  "restoredFiles": 31,
+  "modifiedBaselineFiles": [
+    "README.md",
+    "src/content/orchestrator.js",
+    "src/lib/schema.js"
+  ],
+  "missingBaselineFiles": [],
+  "extraFiles": [],
+  "retiredVideoGuard": "Reject video JSON and prevent stored video jobs from being resumed/reconciled as image jobs.",
+  "browserStorageChanged": false,
+  "generatedMediaChanged": false,
+  "automatedTestsRun": false,
+  "computerUsePerformed": false,
+  "liveRunPerformed": false
+}

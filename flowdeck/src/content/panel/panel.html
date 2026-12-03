@@ -1,0 +1,46 @@
+<div id="root">
+  <header>
+    <span id="proj">FLOWDECK</span>
+    <span id="pill" class="pill idle">no job</span>
+    <button id="hide" title="Hide panel">–</button>
+  </header>
+
+  <div id="msg" hidden></div>
+  <div id="quota-banner" hidden></div>
+  <div id="review-banner" hidden></div>
+
+  <div class="meters">
+    <div class="m"><b id="m-total">0</b><span>total</span></div>
+    <div class="m"><b id="m-completed">0</b><span>done</span></div>
+    <div class="m"><b id="m-generating">0</b><span>generating</span></div>
+    <div class="m"><b id="m-failed">0</b><span>failed</span></div>
+    <div class="m"><b id="m-remaining">0</b><span>remaining</span></div>
+  </div>
+
+  <div class="bar"><div id="fill"></div></div>
+  <div id="eta"></div>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>id</th><th>prompt</th><th>status</th><th>error</th></tr></thead>
+      <tbody id="rows"><tr><td colspan="4" class="empty">Load a JSON to begin.</td></tr></tbody>
+    </table>
+  </div>
+
+  <div class="controls">
+    <label class="btn" id="load-btn">Load JSON<input type="file" id="file" accept=".json,application/json" hidden></label>
+    <button id="resume">Resume</button>
+    <button id="pause">Pause</button>
+    <button id="stop">Stop</button>
+    <button id="reset" title="Clear this queue so you can load its JSON as a fresh run. Saved images are kept.">Reset</button>
+    <button id="retry">Retry failed (0)</button>
+    <button id="export-json">Export JSON</button>
+    <button id="export-csv">Export CSV</button>
+  </div>
+
+  <footer>
+    <div id="version" class="tip"></div>
+    <label><input type="checkbox" id="wakelock"> Keep screen awake during runs</label>
+    <div class="tip">Long runs: keep this tab in its own window · exempt flow.google.com from Memory Saver.</div>
+  </footer>
+</div>

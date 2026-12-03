@@ -1,0 +1,110 @@
+{
+  "date": "2026-10-09",
+  "extension": "FLOWDECK VIDEO",
+  "version": "1.0.7",
+  "request": "Fix duplicate downloads and interrupted automation identified in log (8).",
+  "backup": "C:\\Users\\ALLTRON\\FlowDeck\\backups\\flowdeck-video-1.0.6-before-transport-recovery-fix-20261009\\flowdeck-video",
+  "incidentReport": "C:\\Users\\ALLTRON\\FlowDeck\\diagnostics\\flowdeck-video-log-8-review-20261009.json",
+  "changes": [
+    "Bounded communication retries reuse the exact download ticket and chunk offset; UI mutations are not automatically retried.",
+    "Browser completion is checkpointed before byte transfer; ID/size must match across status, checkpoint and chunks.",
+    "Transport, file-read, decode and unclassified failures preserve tickets; URL acquisition no longer falls through into native export.",
+    "Only confirmed download failure permits retirement; URL failure gets at most two automatic replacement attempts per acquisition. User interruptions remain paused.",
+    "Legacy native checkpoints recover completed URL tickets scoped to the exact submission/result, without the old ten-second lookback.",
+    "Visible flow-pending-tile under one video card establishes progress; historical exclusions and exact identity guards across remount remain.",
+    "Download logs now include result IDs."
+  ],
+  "syntaxChecks": [
+    {
+      "file": "src/core.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/engine.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/files.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/flow.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/panel.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/reference.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/selectors.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/storage.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/trusted-input.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/worker.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    }
+  ],
+  "syntaxPassed": true,
+  "manifestParsed": true,
+  "changedFiles": [
+    "README.md",
+    "manifest.json",
+    "src/core.js",
+    "src/flow.js",
+    "src/selectors.js",
+    "src/storage.js",
+    "src/worker.js"
+  ],
+  "preservedVideoFiles": {
+    "src/engine.js": true,
+    "src/files.js": true,
+    "src/reference.js": true,
+    "src/trusted-input.js": true,
+    "src/panel.js": true
+  },
+  "imagePreservation": {
+    "version": "0.4.5",
+    "fileCount": 33,
+    "unchanged": true
+  },
+  "testsRun": false,
+  "testsChanged": false,
+  "computerUse": false,
+  "paidGeneration": false,
+  "liveAcceptance": "Pending owner reload/refresh and next run. No claim that arbitrary provider UI changes or identity-free remounts can run without recovery.",
+  "sourceSha256": {
+    "src/core.js": "8400c04d154a9b3be68a3a57c3ba6390a73e47283aa1ce71edd4a46d026d0e21",
+    "src/engine.js": "9d5f8d34bf342ae5e124b41bfaf081c9ab8c40dfaa0056a5f352cd8ec451a382",
+    "src/files.js": "b0d4c989517447e5e1c8b650d207c9bb78b3cb103ecf575d244cf1df76a05987",
+    "src/flow.js": "a488ec32be1491567ebc15a687771bc0f8fdf09c2f7e593fd1d2e880ac16b8ad",
+    "src/panel.js": "3764363dcdac129e8bb3456c5839067ca13366cdfe82b4a311fa3674a685954d",
+    "src/reference.js": "d8ad7d20710d1e65ee5af5609c817ee5b31dfc9c238f36fdfacd5bbac29221b6",
+    "src/selectors.js": "c0a52b8489e4420e03da97469b0fab036ca77fc3a495be33d30a0a77b87f09e8",
+    "src/storage.js": "5b467fdcec96a1c9356ecfa4d7aa3ac8e19601d6ed6e2d84229325f2c015f81a",
+    "src/trusted-input.js": "c7d5f363ccaa65b0df438725769ef9b5b395a0d18eff3d6cfc3315d7a42b3d41",
+    "src/worker.js": "0ffa4cc6b4bf201f829d330423465be3718a547b3ca9c0bfc9498ba038513c57"
+  },
+  "manifestSha256": "29694c7226e3725a091c7bae9deef05b6507b5a95f80d1b28802ea5328054d10"
+}

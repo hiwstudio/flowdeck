@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "FLOWDECK",
+  "version": "0.4.9",
+  "description": "Batch image-generation runner for Google Flow. Loads a JSON job, chains generated image references, pauses for review, and saves every image under its scene filename.",
+  "permissions": ["downloads", "storage", "notifications", "alarms", "debugger"],
+  "host_permissions": ["https://flow.google.com/*"],
+  "background": { "service_worker": "src/background/service-worker.js" },
+  "action": { "default_title": "FLOWDECK — open panel" },
+  "icons": {
+    "16": "assets/icons/icon16.png",
+    "48": "assets/icons/icon48.png",
+    "128": "assets/icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://flow.google.com/*"],
+      "js": [
+        "src/lib/types.js",
+        "src/lib/messaging.js",
+        "src/lib/store.js",
+        "src/lib/db.js",
+        "src/lib/folder.js",
+        "src/lib/schema.js",
+        "src/lib/logger.js",
+        "src/content/actuator/selectors.js",
+        "src/content/actuator/completion-detector.js",
+        "src/content/actuator/flow-actuator.js",
+        "src/content/orchestrator.js",
+        "src/content/panel/panel.js",
+        "src/content/mount.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["src/content/panel/panel.html", "src/content/panel/panel.css"],
+      "matches": ["https://flow.google.com/*"]
+    }
+  ]
+}

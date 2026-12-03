@@ -1,0 +1,33 @@
+{
+  "version": "1.0.1",
+  "date": "2026-10-07",
+  "inputLog": "C:/Users/ALLTRON/Downloads/flowdeck-video-log.json",
+  "finding": "Both videos were discovered. A browser MP4 completed, but reading its disk-backed File failed before the final folder write. The fallback then lost its recorded gallery link and timed out hovering.",
+  "existingDownload": {
+    "path": "C:/Users/ALLTRON/Downloads/FlowDeck Video/staging/751ad6ff-8f41-452a-aeee-0d08d9b894ea.mp4",
+    "bytes": 911050,
+    "sha256": "a2e5e22dbc0ef02f5ada265fd019f785a0a32afd456ee5e5ec4eaea998cc2dcf",
+    "videoCodec": "h264",
+    "width": 360,
+    "height": 640,
+    "durationSeconds": 6.016,
+    "fullVideoDecode": "ffmpeg -v error -map 0:v:0 -f null NUL completed without errors"
+  },
+  "checks": {
+    "javascriptSyntax": "passed",
+    "nodeTests": { "passed": 29, "failed": 0 },
+    "imageExtension": { "filesBefore": 31, "filesAfter": 31, "changedHashes": 0 },
+    "computerUse": false,
+    "paidGenerationSubmittedByAgent": false,
+    "liveBrowserSaveFixAccepted": false
+  },
+  "changes": [
+    "Fetch exact tile/player bytes before leaving the selected media",
+    "Read completed download bytes in the extension worker rather than the page file input",
+    "Require enabled file URL access and transfer owned bytes in bounded chunks",
+    "Keep completed tickets on local read errors and recover discarded 1.0.0 tickets when unambiguous",
+    "Retain observed editor identities and report missing tiles with recovery instructions",
+    "Clear stale download/editor bindings only on explicit clip reselection; preserve cached bytes and write intents"
+  ],
+  "remainingAcceptance": "Reload 1.0.1 in Edge, enable file URL access, refresh the original Flow tab and Resume the existing queue. Confirm playable final MP4 files in the selected output folder."
+}

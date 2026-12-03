@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "project": {
+    "name": "ancient-humans-ep04",
+    "outputFolder": "renders/ep04",
+    "aspectRatio": "16:9",
+    "defaults": {
+      "interPromptDelayMs": 6000,
+      "retries": 1,
+      "timeoutMs": 120000
+    }
+  },
+  "prompts": [
+    {
+      "id": "scene_01",
+      "filename": "scene_01",
+      "prompt": "Wide shot of a savanna at dawn, golden light over tall grass, photorealistic"
+    },
+    {
+      "id": "scene_02",
+      "filename": "scene_02",
+      "prompt": "Close-up of hands knapping flint, sparks and stone chips, shallow depth of field"
+    },
+    {
+      "id": "scene_03",
+      "filename": "scene_03",
+      "prompt": "Small band of early humans walking a ridgeline at dusk, silhouettes against orange sky"
+    }
+  ]
+}

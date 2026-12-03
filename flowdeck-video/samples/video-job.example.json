@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "First video run",
+    "mediaType": "video",
+    "agreeUploadRights": false,
+    "defaults": { "timeoutMs": 900000, "interPromptDelayMs": 4000 }
+  },
+  "prompts": [
+    {
+      "id": "shot-01",
+      "reference": "C:/Users/ALLTRON/Pictures/reference.png",
+      "prompt": "Slow, steady camera push toward the subject. Preserve the subject, scene and lighting in the reference image. Natural subtle motion, no cuts, no text.",
+      "saveDir": "videos",
+      "saveName": "shot-01"
+    }
+  ]
+}

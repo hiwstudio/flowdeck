@@ -1,0 +1,20 @@
+{
+  "version": "1.0.6",
+  "date": "2026-10-08",
+  "status": "owner-confirmed-working",
+  "ownerMessage": "good  the flowdeck video works well now",
+  "scope": "Owner reports the extension works well. No additional log identifies the exact completed job or scenarios.",
+  "sourceSHA256": {
+    "src/core.js": "a08d3d0b0ef4d77f471eb7c7321733a0cf70012cf3f2ac97292fb30e979065c5",
+    "src/engine.js": "9d5f8d34bf342ae5e124b41bfaf081c9ab8c40dfaa0056a5f352cd8ec451a382",
+    "src/files.js": "b0d4c989517447e5e1c8b650d207c9bb78b3cb103ecf575d244cf1df76a05987",
+    "src/flow.js": "fcc3d8934c1b80d8e893efca8695b1b02a9e166d6fd2df202bbc90e531883d46",
+    "src/panel.js": "3764363dcdac129e8bb3456c5839067ca13366cdfe82b4a311fa3674a685954d",
+    "src/reference.js": "d8ad7d20710d1e65ee5af5609c817ee5b31dfc9c238f36fdfacd5bbac29221b6",
+    "src/selectors.js": "0a2b11f738b6c1947e8cb7607199d10ede9a264d779a9b9ac03a261173338c5a",
+    "src/storage.js": "1010d1ae24304cd64ff72441ff55f17a7d744bd8e5690c59b8f6a857c8606309",
+    "src/trusted-input.js": "c7d5f363ccaa65b0df438725769ef9b5b395a0d18eff3d6cfc3315d7a42b3d41",
+    "src/worker.js": "b3f500d36bc1f97a563de6044975bef62c7761be4f3f4083d566fd8108df72a2"
+  },
+  "manifestSHA256": "be3f665f8e7258b68ea8390a9fe3aeb3d7a690ab3ea50c73dd91d1bc49b66c9e"
+}

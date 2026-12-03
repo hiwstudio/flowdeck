@@ -1,0 +1,158 @@
+{
+  "version": "0.4.4",
+  "date": "2026-10-08",
+  "inputLog": "C:\\Users\\ALLTRON\\Downloads\\flowdeck-log (36).json",
+  "inputLogSHA256": "bb357a0a9942a399ea67ca4f981fc84a0ac26e0b2712786a4a377d4b963d2729",
+  "job": "hiw-good-mug-kitchen-master-r01",
+  "configuredJSON": {
+    "aspectRatio": "16:9",
+    "outputsPerPrompt": 2
+  },
+  "finding": "Three settings_mismatch events reject observed 288x512 portrait images because JSON requests 16:9 landscape. The old message incorrectly labels 16:9 portrait; x2 is not the demonstrated mismatch.",
+  "evidence": [
+    {
+      "ts": 1791466274029,
+      "event": "settings_mismatch",
+      "promptId": "good_mug_kitchen_master_r01",
+      "detail": "Flow produced 288x512; job requires 16:9. Set Flow to 16:9 portrait and x2, then Resume."
+    },
+    {
+      "ts": 1791466314446,
+      "event": "settings_mismatch",
+      "promptId": "good_mug_kitchen_master_r01",
+      "detail": "Flow produced 288x512; job requires 16:9. Set Flow to 16:9 portrait and x2, then Resume."
+    },
+    {
+      "ts": 1791466380326,
+      "event": "settings_mismatch",
+      "promptId": "good_mug_kitchen_master_r01",
+      "detail": "Flow produced 288x512; job requires 16:9. Set Flow to 16:9 portrait and x2, then Resume."
+    }
+  ],
+  "boundary": "The log does not identify whether the early 288x512 candidate was a final generated image or another newly mounted thumbnail. No live DOM inspection was performed.",
+  "changes": [
+    "Remove aspect/count settings mismatch checks and stop passing JSON settings into image completion.",
+    "Use only the visible Flow count as an optional bounded settle-time hint; save all observed decoded stable new image sources.",
+    "Number Downloads by actual saved count; when Flow produces multiple seed variations, save all and use the first for generated-reference dependencies.",
+    "Exclude known ingredient/video posters and picker contexts from result candidates; snapshot all existing image sources immediately before Generate.",
+    "Collapse duplicate mounted result sources, and include image version in future exported logs."
+  ],
+  "imageOnlyDetectorSource": "Reviewed and adapted pure image completion detector from the retired 0.6.11 backup; no video workflow code was imported.",
+  "syntaxParsing": [
+    {
+      "file": "src/background/service-worker.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/content/actuator/completion-detector.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/content/actuator/flow-actuator.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/content/actuator/selectors.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/content/mount.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/content/orchestrator.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/content/panel/panel.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/lib/db.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/lib/folder.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/lib/logger.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/lib/messaging.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/lib/schema.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/lib/store.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    },
+    {
+      "file": "src/lib/types.js",
+      "exitCode": 0,
+      "diagnostic": ""
+    }
+  ],
+  "manifestParsed": true,
+  "changedBaselineFiles": [
+    "manifest.json",
+    "README.md",
+    "src/content/orchestrator.js",
+    "src/lib/logger.js",
+    "src/lib/schema.js",
+    "src/lib/types.js",
+    "src/content/actuator/completion-detector.js",
+    "src/content/actuator/flow-actuator.js",
+    "src/content/actuator/selectors.js"
+  ],
+  "unchangedImageComponents": {
+    "src/lib/folder.js": true,
+    "src/background/service-worker.js": true,
+    "src/content/panel/panel.js": true,
+    "src/content/panel/panel.html": true,
+    "src/content/panel/panel.css": true
+  },
+  "videoVersion": "1.0.6",
+  "videoFilesCompared": 28,
+  "videoChangedFiles": [],
+  "videoAddedFiles": [],
+  "automatedTestsRun": false,
+  "automatedTestsAddedOrChanged": false,
+  "computerUse": false,
+  "agentPaidGeneration": false,
+  "liveAcceptance": "Pending owner-run reload/refresh of the image extension and generation/save. Image Resume reruns a pending prompt; it does not recover a past mismatch generation.",
+  "backup": "C:\\Users\\ALLTRON\\FlowDeck\\backups\\flowdeck-image-0.4.3-before-settings-policy-fix-20261008\\flowdeck",
+  "sourceSHA256": {
+    "src/background/service-worker.js": "654dd1fae7c46afcffc956eda5e4cd83ae1604bd516171448496cb89f8bdb056",
+    "src/content/actuator/completion-detector.js": "37e1c635daac73991ca2de65c7458530794e503473c120adc96f07590f4d7786",
+    "src/content/actuator/flow-actuator.js": "20449e8d1a4aa9d17dd1b81d9104b11dd5b31b86a2603fe8571e86a13659f45b",
+    "src/content/actuator/selectors.js": "cf545218d0312ba46b6e01cf649e2318c0949c3b0e5e284d103d8bffc689495d",
+    "src/content/mount.js": "c1a11c3f431d63a60bab91bb9249a1d2bc1cbe7a0733fe45ad38726d16c6f94e",
+    "src/content/orchestrator.js": "7ff86414a5adaadb81d35edb5c19ce475ae769ef61833ddedaaf0bbf7fd96ca4",
+    "src/content/panel/panel.js": "18810994d97dc1e4449b416333052c017ff158cdc7f2aaae699da17ecfb2e49b",
+    "src/lib/db.js": "1ebfd22d42be7e17469269c1a6315293486d89c9ed88d154d92f136c9a1da900",
+    "src/lib/folder.js": "b996cc1e1c800b37c16cc9a66b57cd1287f360a93ceb34d887319e4fefe12a29",
+    "src/lib/logger.js": "739e6926a6867005a3d53c0a2c4f3a11a4a47a04f38d19fb05d0b1cb6e8a1d16",
+    "src/lib/messaging.js": "433e3dca1e6c6d78ec91df1f66900f36630c125d1579120ed70e5aad131911b4",
+    "src/lib/schema.js": "09631d5683f554d8d71a118269d35418c28dd4a6d0f2c2b7a37dec72c2c243a5",
+    "src/lib/store.js": "7964d4ea923f2e2e05405c1fa1c76deef12db77a6ac7080c9cb9a3851d03ab5b",
+    "src/lib/types.js": "ffe97f2bf8b2afe62700c37b5998242bc1917a3cc3496ce9e41790d8bcb38cd1"
+  }
+}

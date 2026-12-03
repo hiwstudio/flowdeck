@@ -1,0 +1,23 @@
+{
+  "version": "1.0.2",
+  "date": "2026-10-07",
+  "inputLog": "C:/Users/ALLTRON/Downloads/flowdeck-video-log (1).json",
+  "finding": "Version 1.0.1 was loaded, but Resume paused on old gallery links before the new byte reader could be evaluated. Both original results remain recorded, with no save receipts or cached-byte verification events.",
+  "changes": [
+    "Resume refreshes an entirely unacquired video batch only when the full historical inventory and all recorded current results are accounted for",
+    "Receipts, write intents, cached bytes and active download tickets preserve their bindings",
+    "The complete refreshed batch is checkpointed before acquisition; its original paid submission is retained",
+    "Unavailable-result errors persist their code and immediately show the thumbnail recovery picker",
+    "A uniquely identified completed browser download can be adopted in a new tab for its original project",
+    "Download recovery and gallery recovery outcomes now produce redacted diagnostics"
+  ],
+  "checks": {
+    "automatedTestsPassed": 42,
+    "automatedTestsFailed": 0,
+    "testRuns": ["39 core/engine/flow/worker tests", "3 panel recovery tests"],
+    "javascriptSyntax": "passed; updated panel also compiled in its production-source VM tests",
+    "liveBrowserRecoveryAndSave": "pending owner confirmation",
+    "computerUse": false,
+    "agentSubmittedPaidGeneration": false
+  }
+}
